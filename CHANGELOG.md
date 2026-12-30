@@ -1,9 +1,18 @@
 # Changelog
 
-## [1.0.17]
+## [Unreleased]
+
+### Fixed
+
+- A new wallet finds its first node by itself again: takes `flnd` v0.2.7,
+  `go-flokicoin` v0.26.5 and `flokicoin-neutrino` v0.17.4, which ask the start
+  addresses by their plain name and add `seed.flokicoin.org`.
 
 ### Changed
 
+- Builds with Go 1.26.12, `walletd` v0.2.4 and `lightning-onion` v1.0.5, and takes
+  the newer `golang.org/x/net`, `klauspost/compress` and OpenTelemetry libraries
+  that `flnd` needs.
 - **Still on v0?** If your wallet is set to `electrum-flc.hashboard.space`,
   change it to another server before you use the wallet again. That server is
   gone for good. To move to v1, create a new wallet there and send your coins
