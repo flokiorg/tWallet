@@ -110,8 +110,8 @@
 
 ; The DNS server as host:port that Tor will use for SRV queries.
 ; Note: Must have TCP resolution enabled.
-; Default is ln.myfloki.com:53
-; tor.dns=ln.myfloki.com:53
+; There is no default.
+; tor.dns=dns.example.com:53
 
 ; The host:port that Tor is listening on for control connections.
 ; Required for creating hidden services (onion addresses).
