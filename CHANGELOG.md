@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.17]
+
+### Changed
+
+- **Still on v0?** If your wallet is set to `electrum-flc.hashboard.space`,
+  change it to another server before you use the wallet again. That server is
+  gone for good. To move to v1, create a new wallet there and send your coins
+  to it: v1 can't read a v0 seed phrase.
+
 ## [1.0.17-rc.1]
 
 ### Changed
