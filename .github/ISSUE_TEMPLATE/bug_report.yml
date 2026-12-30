@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for taking the time to report an issue! 🚀
+        We read every report and fix what we can, but we can't answer here. Never post your seed or keys.
   - type: textarea
     id: description
     attributes:
