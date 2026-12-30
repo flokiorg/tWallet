@@ -1,9 +1,7 @@
-> [!IMPORTANT]
-> **This repository has moved to Flokicoin's own git server.**
-> Development of `twallet` now happens at
-> `nostr://npub1lfwkfe3kt60wa3nqeysmwz3t7h7n3p0zpruqd7yzlqf500rnp68qxzkjuj/grasp.flokicoin.org/twallet`,
-> with its full history. This GitHub copy stays readable, but new changes, issues and pull requests go to the new home.
-> To clone it: install [ngit](https://ngit.dev) and run `git clone nostr://npub1lfwkfe3kt60wa3nqeysmwz3t7h7n3p0zpruqd7yzlqf500rnp68qxzkjuj/grasp.flokicoin.org/twallet`.
+> [!NOTE]
+> **Send changes as a pull request on GitHub.** We review and merge on Flokicoin's own git server, and a member brings
+> your pull request there for you, with your name on it. How it works: [CONTRIBUTING.md](CONTRIBUTING.md).
+> To clone it: `git clone https://github.com/flokiorg/tWallet`
 
 # tWallet
 
@@ -13,7 +11,7 @@ Learn more: https://docs.flokicoin.org/wallets/twallet
 
 ## Reporting Issues
 
-If you encounter a bug or have a feature request, please use the [GitHub Issue Tracker](https://github.com/flokiorg/twallet/issues). 
+If you encounter a bug, please use the [bug report form](https://github.com/flokiorg/tWallet/issues/new/choose). We read every report, but we can't answer there.
 
 When reporting a bug, please include:
 1.  A clear description of the issue.
