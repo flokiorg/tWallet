@@ -31,3 +31,37 @@ jobs:
 
       - name: Test
         run: go test -timeout 20m ./...
+
+  # A new user's first start: an empty data folder, no peers given, mainnet.
+  # The second run is given the known nodes. If only the first one fails, the
+  # start addresses are at fault; if both fail, the nodes don't serve light
+  # wallets. A release waits until the first one passes.
+  first-run:
+    name: First run (${{ matrix.name }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: no peers given
+            addpeers: ""
+          - name: known nodes given
+            addpeers: "62.171.141.201:15212,89.117.56.208:15212,173.249.19.123:15212"
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache: true
+
+      - name: Start, find a peer, load headers and a filter
+        env:
+          FIRSTRUN_ADDPEERS: ${{ matrix.addpeers }}
+        run: >-
+          go test -v -count=1 -timeout 35m -run '^TestFirstRun$'
+          -tags "firstrun neutrinorpc walletrpc chainrpc invoicesrpc routerrpc peersrpc"
+          ./flnd
